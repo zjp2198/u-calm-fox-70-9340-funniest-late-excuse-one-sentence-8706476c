@@ -24,6 +24,9 @@ def main() -> int:
     if "\n" in text or "\r" in text:
         print("entry line must be a single line", file=sys.stderr)
         return 1
+    if not text.endswith("."):
+        print("entry line must be one sentence ending in a period", file=sys.stderr)
+        return 1
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
