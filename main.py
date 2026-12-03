@@ -8,7 +8,7 @@ to /output/entry.txt (and prints it).
 import os
 import sys
 
-LINE = "Sorry I'm late \u2014 my phone's face unlock didn't recognise me before coffee, so the building listed me as an intruder and I had to reapply for my own job."
+LINE = "Sorry I'm late \u2014 the office face scanner didn't recognise me before coffee, so security flagged me as an intruder and I had to re-interview for my own job."
 
 def main() -> int:
     text = LINE.strip()

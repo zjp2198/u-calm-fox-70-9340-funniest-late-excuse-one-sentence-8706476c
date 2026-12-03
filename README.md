@@ -6,7 +6,7 @@
 
 One sentence giving the funniest excuse for being late (152 characters):
 
-> Sorry I'm late — my phone's face unlock didn't recognise me before coffee, so the building listed me as an intruder and I had to reapply for my own job.
+> Sorry I'm late — the office face scanner didn't recognise me before coffee, so security flagged me as an intruder and I had to re-interview for my own job.
 
 Why it wins: it takes the most tired excuse in the book — the phone didn't recognise me — and escalates it past the person into the building itself, so the punchline is not "I was locked out" but "I had to reapply for my own job". One clean sentence, no traffic, no alarm clock, no goose; every clause raises the stakes, and anyone whose phone has ever failed them before coffee has lived the first half of it.
 
